@@ -2,7 +2,7 @@
 
 هذا المستودع العام مخصص فقط لملفات APK الموقعة للنشر وبيانات التحديث. الكود المصدري يوجد في مستودع Salaty-Android الخاص.
 
-لا توجد نسخة رسمية منشورة حاليًا.
+**الإصدار الرسمي الحالي: [صلاتي 1.0.0](https://github.com/Eslam-Salah/Salaty-Updates/releases/tag/v1.0.0)** — [تحميل APK الموقّع](https://github.com/Eslam-Salah/Salaty-Updates/releases/download/v1.0.0/Salaty-v1.0.0-Build7-signed.apk).
 
 ## نشر إصدار جديد
 

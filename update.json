@@ -1,5 +1,18 @@
 {
   "schema": 1,
   "packageName": "com.eslamsalah.salaty",
-  "available": false
+  "available": true,
+  "versionCode": 7,
+  "versionName": "1.0.0",
+  "apkUrl": "https://github.com/Eslam-Salah/Salaty-Updates/releases/download/v1.0.0/Salaty-v1.0.0-Build7-signed.apk",
+  "sha256": "e701b40a4d33c4d935bfa8db85161f998f96cb2cb9f12c34861869943c6cd1fa",
+  "sizeBytes": 12410057,
+  "notes": [
+    "مواقيت الصلوات والعد التنازلي للصلاة القادمة.",
+    "تنبيهات الصلاة مع التحكم بالصوت والصلاحيات.",
+    "متتبع الصلوات اليومية والإحصائيات.",
+    "بوصلة لتحديد اتجاه القبلة.",
+    "ويدجت للصلاة القادمة ومواقيت اليوم.",
+    "إعدادات الموقع وطريقة الحساب والتحديثات داخل التطبيق."
+  ]
 }

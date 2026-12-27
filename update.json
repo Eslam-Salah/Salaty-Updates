@@ -2,15 +2,13 @@
     "schema":  1,
     "packageName":  "com.eslamsalah.salaty",
     "available":  true,
-    "versionCode":  27,
-    "versionName":  "1.1.10",
-    "apkUrl":  "https://github.com/Eslam-Salah/Salaty-Updates/releases/download/v1.1.10/Salaty-v1.1.10-Build27-signed.apk",
-    "sha256":  "71a1a028f2644638069922df73fd8ba54dfd95ad89ed89ee327494329ab794c0",
+    "versionCode":  28,
+    "versionName":  "1.1.11",
+    "apkUrl":  "https://github.com/Eslam-Salah/Salaty-Updates/releases/download/v1.1.11/Salaty-v1.1.11-Build28-signed.apk",
+    "sha256":  "dee4feec587b09ecc66c5214ff89f407df6ec5bca94925e35ed086c26786d68e",
     "sizeBytes":  16535009,
     "notes":  [
-                  "حركة أكثر استجابة لمؤشر القبلة عند دوران الهاتف، مع الحفاظ على المسار الصحيح عند عبور اتجاه الشمال.",
-                  "زيادة مساحة البوصلة وتوضيح حالة فقد الإشارة أو عدم توفر الحساس.",
-                  "عدم اعتماد قراءة قديمة عند توقف الحساس أو عند العودة إلى التطبيق، واستئناف القراءة مباشرة.",
-                  "تحسين تنعيم حركة البوصلة مع الحفاظ على شروط المحاذاة الموثوقة."
+                  "إضافة خيار لإيقاف الأذان الجاري بالضغط على زر رفع الصوت أو خفضه، مع إمكانية تشغيل الميزة أو إيقافها من إعدادات الأذان والتنبيهات.",
+                  "عند إيقاف الخيار، تستمر أزرار الصوت في التحكم بمستوى صوت الهاتف كالمعتاد."
               ]
 }

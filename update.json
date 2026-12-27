@@ -2,14 +2,14 @@
     "schema":  1,
     "packageName":  "com.eslamsalah.salaty",
     "available":  true,
-    "versionCode":  29,
-    "versionName":  "1.1.12",
-    "apkUrl":  "https://github.com/Eslam-Salah/Salaty-Updates/releases/download/v1.1.12/Salaty-v1.1.12-Build29-signed.apk",
-    "sha256":  "a1c6e7a5b28bece6dfab536450507e1023dd10e24a53ec9aad3c4cfbf522ef16",
-    "sizeBytes":  15715737,
+    "versionCode":  31,
+    "versionName":  "1.1.14",
+    "apkUrl":  "https://github.com/Eslam-Salah/Salaty-Updates/releases/download/v1.1.14/Salaty-v1.1.14-Build31-signed.apk",
+    "sha256":  "ae890cde635d375d74f4e8d8d9c33a2b9e66be0df7bb24a7a251ec5407f3911d",
+    "sizeBytes":  15732121,
     "notes":  [
-                  "تبسيط شاشة اختيار صوت الأذان وإبقاء صوت أساسي مدمج جاهز دون الحاجة إلى ملف خارجي.",
-                  "إبقاء صوت الفجر المخصص والتكبير بدل الأذان الكامل وإمكانية اختيار ملف صوت من الهاتف اختيارياً.",
-                  "حذف الصوت الإضافي المدمج لتقليل حجم التطبيق."
+                  "توحيد الهوية البصرية لصفحات صلاتي بالاستفادة من تصميم صفحة صوت الأذان، وتنظيم الإعدادات في بطاقات أوضح.",
+                  "خيار إشعار فقط في الوضع الصامت والاهتزاز، مفعّل افتراضيًا؛ يمكن إيقافه للسماح بصوت الأذان حسب إعدادات الهاتف.",
+                  "تحسين اكتشاف توقف البوصلة واستعادة اتصال الحساسات تلقائيًا عند فقدان الإشارة."
               ]
 }

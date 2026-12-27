@@ -2,13 +2,14 @@
     "schema":  1,
     "packageName":  "com.eslamsalah.salaty",
     "available":  true,
-    "versionCode":  28,
-    "versionName":  "1.1.11",
-    "apkUrl":  "https://github.com/Eslam-Salah/Salaty-Updates/releases/download/v1.1.11/Salaty-v1.1.11-Build28-signed.apk",
-    "sha256":  "dee4feec587b09ecc66c5214ff89f407df6ec5bca94925e35ed086c26786d68e",
-    "sizeBytes":  16535009,
+    "versionCode":  29,
+    "versionName":  "1.1.12",
+    "apkUrl":  "https://github.com/Eslam-Salah/Salaty-Updates/releases/download/v1.1.12/Salaty-v1.1.12-Build29-signed.apk",
+    "sha256":  "a1c6e7a5b28bece6dfab536450507e1023dd10e24a53ec9aad3c4cfbf522ef16",
+    "sizeBytes":  15715737,
     "notes":  [
-                  "إضافة خيار لإيقاف الأذان الجاري بالضغط على زر رفع الصوت أو خفضه، مع إمكانية تشغيل الميزة أو إيقافها من إعدادات الأذان والتنبيهات.",
-                  "عند إيقاف الخيار، تستمر أزرار الصوت في التحكم بمستوى صوت الهاتف كالمعتاد."
+                  "تبسيط شاشة اختيار صوت الأذان وإبقاء صوت أساسي مدمج جاهز دون الحاجة إلى ملف خارجي.",
+                  "إبقاء صوت الفجر المخصص والتكبير بدل الأذان الكامل وإمكانية اختيار ملف صوت من الهاتف اختيارياً.",
+                  "حذف الصوت الإضافي المدمج لتقليل حجم التطبيق."
               ]
 }
